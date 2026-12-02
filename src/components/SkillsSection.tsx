@@ -76,12 +76,8 @@ export default function SkillsSection() {
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="font-display text-xs font-bold uppercase tracking-widest text-[#6F34FE] dark:text-[#A584FF]">
-            Skills
-          </p>
-          <h2 className="mt-1.5 font-display text-3xl font-bold tracking-tight text-[#3F396D] sm:text-4xl dark:text-white">
-            Technical Stack
-          </h2>
+          <p className="type-eyebrow">Skills</p>
+          <h2 className="type-section-title">Technical Stack</h2>
         </div>
 
         {/* Clean Grouped Skill Rows */}
@@ -98,7 +94,7 @@ export default function SkillsSection() {
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#6F34FE]/10 text-[#6F34FE] dark:bg-[#6F34FE]/20 dark:text-[#A584FF]">
                     <CategoryIcon className="h-4 w-4" />
                   </span>
-                  <h3 className="font-display text-base font-bold text-[#3F396D] dark:text-white">
+                  <h3 className="text-base font-bold text-[#3F396D] dark:text-white">
                     {category.label}
                   </h3>
                 </div>

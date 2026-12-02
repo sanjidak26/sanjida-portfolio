@@ -15,14 +15,14 @@ export default function HeroSection() {
           <div className="min-w-0 lg:col-span-7">
             <p
               style={{ animationDelay: "0ms" }}
-              className="animate-hero-up font-display text-3xl font-semibold tracking-tight text-[#3F396D] sm:text-4xl lg:text-[42px] dark:text-slate-200"
+              className="animate-hero-up text-3xl font-bold tracking-tight text-[#3F396D] sm:text-4xl lg:text-[40px] dark:text-slate-200"
             >
               Hello! I Am
             </p>
 
             <h1
               style={{ animationDelay: "70ms" }}
-              className="animate-hero-up mt-1 font-display text-4xl font-bold tracking-tight text-[#6F34FE] sm:text-5xl lg:text-[54px] lg:leading-[1.1] dark:text-[#9D7BFF]"
+              className="animate-hero-up mt-1 text-4xl font-extrabold tracking-tight text-[#6F34FE] sm:text-5xl lg:text-[52px] lg:leading-[1.1] dark:text-[#9D7BFF]"
             >
               {PROFILE.name}
             </h1>
@@ -36,7 +36,7 @@ export default function HeroSection() {
 
             <p
               style={{ animationDelay: "210ms" }}
-              className="animate-hero-up mt-4 max-w-xl text-sm leading-relaxed text-[#6B6C82] sm:text-[15.5px] dark:text-slate-300"
+              className="animate-hero-up mt-4 max-w-xl text-sm leading-relaxed text-[#6B6C82] sm:text-base dark:text-slate-300"
             >
               I am a B.Tech Computer Science &amp; Engineering graduate from Narula Institute of Technology (June 2026, 8.45 SGPA), specializing in building production-ready web applications with the MERN stack and Next.js. From designing MongoDB schemas and securing role-based workflows with NextAuth.js and JWT to integrating Gemini AI for actionable insights, I focus on shipping clean, reliable software—backed by 200+ solved DSA problems and a 5-Star Gold SQL Badge on HackerRank.
             </p>
@@ -48,7 +48,7 @@ export default function HeroSection() {
             >
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center rounded-full bg-[#20C997] px-9 py-3 font-display text-sm font-semibold text-white shadow-md shadow-[#20C997]/25 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg"
+                className="inline-flex items-center justify-center rounded-full bg-[#20C997] px-9 py-3 text-sm font-semibold text-white shadow-md shadow-[#20C997]/25 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg"
               >
                 Hire Me
               </a>
@@ -56,7 +56,7 @@ export default function HeroSection() {
               <a
                 href={PROFILE.resumeUrl}
                 download={PROFILE.resumeFileName}
-                className="inline-flex items-center gap-2 rounded-full border border-[#6F34FE]/30 bg-white px-6 py-3 font-display text-sm font-semibold text-[#3F396D] shadow-2xs transition-all hover:-translate-y-0.5 hover:border-[#6F34FE] hover:text-[#6F34FE] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#9D7BFF]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#6F34FE]/30 bg-white px-6 py-3 text-sm font-semibold text-[#3F396D] shadow-2xs transition-all hover:-translate-y-0.5 hover:border-[#6F34FE] hover:text-[#6F34FE] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#9D7BFF]"
               >
                 <Download className="h-4 w-4" />
                 <span>Download Resume</span>

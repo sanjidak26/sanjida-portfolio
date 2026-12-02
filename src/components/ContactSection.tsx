@@ -66,13 +66,9 @@ export default function ContactSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="font-display text-xs font-bold uppercase tracking-widest text-[#6F34FE] dark:text-[#A584FF]">
-            Contact
-          </p>
-          <h2 className="mt-1.5 font-display text-3xl font-bold tracking-tight text-[#3F396D] sm:text-4xl dark:text-white">
-            Get In Touch
-          </h2>
-          <p className="mt-3 text-sm text-[#6B6C82] sm:text-base dark:text-slate-300">
+          <p className="type-eyebrow">Contact</p>
+          <h2 className="type-section-title">Get In Touch</h2>
+          <p className="type-section-lead">
             Open to SDE and Full-Stack Developer opportunities. Feel free to reach out directly via email, phone, or LinkedIn.
           </p>
         </div>
@@ -173,7 +169,7 @@ export default function ContactSection() {
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-3 font-display text-sm font-semibold text-[#3F396D] shadow-xs transition-all hover:border-[#0A66C2] hover:text-[#0A66C2] dark:border-slate-800 dark:bg-[#0D0B1F] dark:text-slate-200 dark:hover:border-[#3898FF]"
+                className="flex items-center justify-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-3 text-sm font-semibold text-[#3F396D] shadow-xs transition-all hover:border-[#0A66C2] hover:text-[#0A66C2] dark:border-slate-800 dark:bg-[#0D0B1F] dark:text-slate-200 dark:hover:border-[#3898FF]"
               >
                 <Linkedin className="h-4 w-4 text-[#0A66C2] dark:text-[#3898FF]" />
                 <span>LinkedIn</span>
@@ -182,7 +178,7 @@ export default function ContactSection() {
                 href={PROFILE.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-3 font-display text-sm font-semibold text-[#3F396D] shadow-xs transition-all hover:border-[#6F34FE] hover:text-[#6F34FE] dark:border-slate-800 dark:bg-[#0D0B1F] dark:text-slate-200"
+                className="flex items-center justify-center gap-2 rounded-full border border-indigo-100 bg-white px-4 py-3 text-sm font-semibold text-[#3F396D] shadow-xs transition-all hover:border-[#6F34FE] hover:text-[#6F34FE] dark:border-slate-800 dark:bg-[#0D0B1F] dark:text-slate-200"
               >
                 <Github className="h-4 w-4" />
                 <span>GitHub</span>
@@ -192,7 +188,7 @@ export default function ContactSection() {
             <a
               href={PROFILE.resumeUrl}
               download={PROFILE.resumeFileName}
-              className="flex w-full items-center justify-center gap-2 rounded-full bg-[#20C997] px-5 py-3.5 font-display text-sm font-semibold text-white shadow-md shadow-[#20C997]/20 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg"
+              className="flex w-full items-center justify-center gap-2 rounded-full bg-[#20C997] px-5 py-3.5 text-sm font-semibold text-white shadow-md shadow-[#20C997]/20 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg"
             >
               <Download className="h-4 w-4" />
               <span>Download Resume (PDF)</span>
@@ -201,7 +197,7 @@ export default function ContactSection() {
 
           {/* Interactive Message Form */}
           <div className="min-w-0 rounded-3xl border border-indigo-100/80 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7 dark:border-slate-800 dark:bg-[#0D0B1F]">
-            <h3 className="font-display text-xl font-bold text-[#3F396D] dark:text-white">
+            <h3 className="text-xl font-bold text-[#3F396D] dark:text-white">
               Send a Message
             </h3>
             <p className="mt-1 text-sm text-[#6B6C82] dark:text-slate-300">
@@ -296,7 +292,7 @@ export default function ContactSection() {
 
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#20C997] px-8 py-3 font-display text-sm font-semibold text-white shadow-md shadow-[#20C997]/25 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#20C997] px-8 py-3 text-sm font-semibold text-white shadow-md shadow-[#20C997]/25 transition-all hover:-translate-y-0.5 hover:bg-[#19B385] hover:shadow-lg sm:w-auto"
               >
                 <Send className="h-4 w-4" />
                 <span>Send Message</span>

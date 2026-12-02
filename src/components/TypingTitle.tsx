@@ -33,7 +33,7 @@ export default function TypingTitle() {
   return (
     <p
       aria-label={FULL_TITLE}
-      className="mt-2 flex min-h-[1.75rem] items-center font-display text-base font-semibold tracking-wide text-[#3F396D]/85 sm:text-lg dark:text-slate-300"
+      className="mt-2.5 flex min-h-[1.75rem] items-center text-base font-semibold tracking-normal text-[#3F396D]/85 sm:text-lg dark:text-slate-300"
     >
       <span>{displayed}</span>
       <span

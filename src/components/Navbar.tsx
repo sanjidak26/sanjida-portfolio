@@ -79,7 +79,7 @@ export default function Navbar() {
         {/* Reference-style Clean Logo / Name */}
         <a
           href="#home"
-          className="font-display text-2xl font-bold tracking-tight text-[#3F396D] transition-colors hover:text-[#6F34FE] dark:text-white dark:hover:text-[#9D7BFF]"
+          className="text-2xl font-extrabold tracking-tight text-[#3F396D] transition-colors hover:text-[#6F34FE] dark:text-white dark:hover:text-[#9D7BFF]"
         >
           Portfolio
         </a>
@@ -92,7 +92,7 @@ export default function Navbar() {
               <li key={item.id}>
                 <a
                   href={`#${item.id}`}
-                  className={`font-display text-[15px] font-semibold transition-colors ${
+                  className={`text-[15px] font-semibold transition-colors ${
                     active
                       ? "text-[#6F34FE] dark:text-[#A584FF]"
                       : "text-[#3F396D] hover:text-[#6F34FE] dark:text-slate-300 dark:hover:text-white"
@@ -119,7 +119,7 @@ export default function Navbar() {
           <a
             href={PROFILE.resumeUrl}
             download={PROFILE.resumeFileName}
-            className="hidden items-center gap-1.5 rounded-full border border-[#6F34FE]/25 bg-[#F4F7FF] px-4 py-2 font-display text-sm font-semibold text-[#3F396D] transition-all hover:border-[#6F34FE] hover:text-[#6F34FE] sm:inline-flex dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#9D7BFF]"
+            className="hidden items-center gap-1.5 rounded-full border border-[#6F34FE]/25 bg-[#F4F7FF] px-4 py-2 text-sm font-semibold text-[#3F396D] transition-all hover:border-[#6F34FE] hover:text-[#6F34FE] sm:inline-flex dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-[#9D7BFF]"
           >
             <Download className="h-3.5 w-3.5" />
             <span>Resume</span>
@@ -127,7 +127,7 @@ export default function Navbar() {
 
           <a
             href="#contact"
-            className="hidden rounded-full bg-[#20C997] px-6 py-2 font-display text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-[#19B385] sm:inline-flex"
+            className="hidden rounded-full bg-[#20C997] px-6 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-[#19B385] sm:inline-flex"
           >
             Contact
           </a>
@@ -155,7 +155,7 @@ export default function Navbar() {
                   <a
                     href={`#${item.id}`}
                     onClick={() => setMobileOpen(false)}
-                    className={`block rounded-xl px-3.5 py-2 font-display text-sm font-semibold transition-colors ${
+                    className={`block rounded-xl px-3.5 py-2 text-sm font-semibold transition-colors ${
                       active
                         ? "bg-[#F4F7FF] text-[#6F34FE] dark:bg-slate-900 dark:text-[#A584FF]"
                         : "text-[#3F396D] hover:bg-[#F4F7FF] dark:text-slate-300 dark:hover:bg-slate-900"
@@ -172,7 +172,7 @@ export default function Navbar() {
               href={PROFILE.resumeUrl}
               download={PROFILE.resumeFileName}
               onClick={() => setMobileOpen(false)}
-              className="flex items-center justify-center gap-1.5 rounded-full border border-[#6F34FE]/30 bg-[#F4F7FF] px-4 py-2.5 font-display text-xs font-semibold text-[#3F396D] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+              className="flex items-center justify-center gap-1.5 rounded-full border border-[#6F34FE]/30 bg-[#F4F7FF] px-4 py-2.5 text-xs font-semibold text-[#3F396D] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
             >
               <Download className="h-3.5 w-3.5" />
               <span>Resume</span>
@@ -180,7 +180,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setMobileOpen(false)}
-              className="flex items-center justify-center rounded-full bg-[#20C997] px-4 py-2.5 font-display text-xs font-semibold text-white"
+              className="flex items-center justify-center rounded-full bg-[#20C997] px-4 py-2.5 text-xs font-semibold text-white"
             >
               Contact
             </a>

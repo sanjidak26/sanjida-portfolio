@@ -11,15 +11,11 @@ export default function AboutSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="font-display text-xs font-bold uppercase tracking-widest text-[#6F34FE] dark:text-[#A584FF]">
-            About Me
-          </p>
-          <h2 className="mt-1.5 font-display text-3xl font-bold tracking-tight text-[#3F396D] sm:text-4xl dark:text-white">
+          <p className="type-eyebrow">About Me</p>
+          <h2 className="type-section-title">
             Building Reliable Full-Stack Software
           </h2>
-          <p className="mt-3 text-sm leading-relaxed text-[#6B6C82] sm:text-base dark:text-slate-300">
-            {PROFILE.aboutNarrative[0]}
-          </p>
+          <p className="type-section-lead">{PROFILE.aboutNarrative[0]}</p>
         </div>
 
         {/* 4 Compact Capability Cards */}
@@ -34,12 +30,10 @@ export default function AboutSection() {
                 <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#6F34FE]/10 text-[#6F34FE] transition-colors group-hover:bg-[#20C997] group-hover:text-white dark:bg-[#6F34FE]/20 dark:text-[#A584FF]">
                   <Icon className="h-5 w-5" />
                 </div>
-                <h3 className="mt-3.5 font-display text-base font-bold text-[#3F396D] dark:text-white">
+                <h3 className="mt-3.5 text-base font-bold leading-snug text-[#3F396D] dark:text-white">
                   {pillar.title}
                 </h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#6B6C82] dark:text-slate-300">
-                  {pillar.description}
-                </p>
+                <p className="type-body mt-1.5">{pillar.description}</p>
               </div>
             );
           })}
@@ -47,7 +41,7 @@ export default function AboutSection() {
 
         {/* Compact Inline Languages Strip */}
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5 rounded-2xl border border-indigo-100/80 bg-[#F8FAFF] px-4 py-3 dark:border-slate-800 dark:bg-[#131129]">
-          <span className="inline-flex items-center gap-1.5 font-display text-xs font-bold uppercase tracking-wider text-[#3F396D] dark:text-slate-200">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#3F396D] dark:text-slate-200">
             <Globe2 className="h-4 w-4 text-[#6F34FE] dark:text-[#A584FF]" />
             <span>Languages:</span>
           </span>

@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-indigo-100/80 bg-[#211E3D] py-10 text-white dark:border-slate-800 dark:bg-[#080614]">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
         <div className="text-center sm:text-left">
-          <p className="font-display text-base font-bold text-white">
+          <p className="text-base font-bold text-white">
             {PROFILE.name} &mdash; {PROFILE.role}
           </p>
           <p className="mt-1 text-xs text-indigo-200/80">
@@ -43,7 +43,7 @@ export default function Footer() {
           <a
             href="#home"
             aria-label="Back to top"
-            className="inline-flex h-9 items-center gap-1 rounded-full bg-[#20C997] px-4 font-display text-xs font-semibold text-white transition-colors hover:bg-[#19B385]"
+            className="inline-flex h-9 items-center gap-1 rounded-full bg-[#20C997] px-4 text-xs font-semibold text-white transition-colors hover:bg-[#19B385]"
           >
             <ArrowUp className="h-3.5 w-3.5" />
             <span>Top</span>
