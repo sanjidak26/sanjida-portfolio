@@ -18,13 +18,18 @@ export default function Navbar() {
   const [activeId, setActiveId] = useState("home");
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
   const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
     setIsDark(document.documentElement.classList.contains("dark"));
 
     const onScroll = () => {
-      setScrolled(window.scrollY > 16);
+      const y = window.scrollY;
+      setScrolled(y > 16);
+      const docHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(docHeight > 0 ? Math.min(100, (y / docHeight) * 100) : 0);
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -72,6 +77,11 @@ export default function Navbar() {
           : "bg-white dark:bg-[#0D0B1F]"
       }`}
     >
+      <div
+        aria-hidden="true"
+        style={{ width: `${scrollProgress}%` }}
+        className="h-[2.5px] bg-gradient-to-r from-[#6F34FE] to-[#20C997] transition-[width] duration-150 ease-out"
+      />
       <nav
         aria-label="Primary navigation"
         className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8"

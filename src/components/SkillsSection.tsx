@@ -25,6 +25,7 @@ import {
   Wind,
 } from "lucide-react";
 import { SKILL_CATEGORIES } from "@/data/portfolio";
+import Reveal from "@/components/Reveal";
 
 const CATEGORY_ICONS: Record<string, LucideIcon> = {
   languages: Code2,
@@ -75,13 +76,16 @@ export default function SkillsSection() {
       className="bg-pastel-section border-t border-indigo-100/60 py-14 sm:py-20 dark:border-slate-800/80"
     >
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <p className="type-eyebrow">Skills</p>
-          <h2 className="type-section-title">Technical Stack</h2>
-        </div>
+        <Reveal>
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="type-eyebrow">Skills</p>
+            <h2 className="type-section-title">Technical Stack</h2>
+          </div>
+        </Reveal>
 
         {/* Clean Grouped Skill Rows */}
-        <div className="mt-10 divide-y divide-indigo-100/80 rounded-3xl border border-indigo-100/80 bg-white px-5 shadow-2xs sm:px-8 dark:divide-slate-800/80 dark:border-slate-800 dark:bg-[#0D0B1F]">
+        <Reveal delay={100}>
+          <div className="mt-10 divide-y divide-indigo-100/80 rounded-3xl border border-indigo-100/80 bg-white px-5 shadow-2xs sm:px-8 dark:divide-slate-800/80 dark:border-slate-800 dark:bg-[#0D0B1F]">
           {SKILL_CATEGORIES.map((category) => {
             const CategoryIcon = CATEGORY_ICONS[category.id] ?? Code2;
             return (
@@ -126,6 +130,7 @@ export default function SkillsSection() {
             );
           })}
         </div>
+        </Reveal>
       </div>
     </section>
   );

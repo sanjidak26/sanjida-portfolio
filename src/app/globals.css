@@ -93,12 +93,26 @@ body {
   }
 }
 
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
 .animate-hero-up {
   animation: heroFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .animate-hero-photo {
   animation: heroPhotoIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
 }
 
 .animate-caret {
@@ -108,6 +122,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .animate-hero-up,
   .animate-hero-photo,
+  .animate-float-slow,
   .animate-caret {
     animation: none;
   }

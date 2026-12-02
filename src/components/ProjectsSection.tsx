@@ -11,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { PROJECTS, ProjectItem } from "@/data/portfolio";
+import Reveal from "@/components/Reveal";
 
 interface LightboxState {
   projectTitle: string;
@@ -43,13 +44,15 @@ export default function ProjectsSection() {
       className="border-t border-indigo-100/60 bg-white py-14 sm:py-20 dark:border-slate-800/80 dark:bg-[#0D0B1F]"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <p className="type-eyebrow">Projects</p>
-          <h2 className="type-section-title">Featured Full-Stack Work</h2>
-          <p className="type-section-lead">
-            Production web applications built end-to-end and captured directly from live Vercel deployments.
-          </p>
-        </div>
+        <Reveal>
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="type-eyebrow">Projects</p>
+            <h2 className="type-section-title">Featured Full-Stack Work</h2>
+            <p className="type-section-lead">
+              Production web applications built end-to-end and captured directly from live Vercel deployments.
+            </p>
+          </div>
+        </Reveal>
 
         <div className="mt-10 space-y-8">
           {PROJECTS.map((project, index) => {
@@ -58,10 +61,10 @@ export default function ProjectsSection() {
             const reverseLayout = index % 2 === 1;
 
             return (
-              <article
-                key={project.id}
-                className="overflow-hidden rounded-3xl border border-indigo-100/80 bg-white shadow-sm transition-shadow hover:shadow-lg dark:border-slate-800 dark:bg-[#0D0B1F]"
-              >
+              <Reveal key={project.id} delay={index * 110}>
+                <article
+                  className="overflow-hidden rounded-3xl border border-indigo-100/80 bg-white shadow-sm transition-all duration-300 hover:border-[#6F34FE]/35 hover:shadow-lg dark:border-slate-800 dark:bg-[#0D0B1F]"
+                >
                 <div className="grid items-stretch lg:grid-cols-12">
                   {/* Visual Preview Column */}
                   <div
@@ -237,6 +240,7 @@ export default function ProjectsSection() {
                   </div>
                 </div>
               </article>
+              </Reveal>
             );
           })}
         </div>

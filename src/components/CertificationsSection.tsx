@@ -11,6 +11,7 @@ import {
   Users,
 } from "lucide-react";
 import { ACHIEVEMENTS, CERTIFICATIONS, CertificationItem } from "@/data/portfolio";
+import Reveal from "@/components/Reveal";
 
 function CertificatePreview({ cert }: { cert: CertificationItem }) {
   const [failed, setFailed] = useState(false);
@@ -47,23 +48,25 @@ export default function CertificationsSection() {
       className="border-t border-indigo-100/60 bg-white py-14 sm:py-20 dark:border-slate-800/80 dark:bg-[#0D0B1F]"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <p className="type-eyebrow">Credentials &amp; Milestones</p>
-          <h2 className="type-section-title">
-            Achievements &amp; Certifications
-          </h2>
-          <p className="type-section-lead">
-            Verified credentials in Agentic AI, Artificial Intelligence, and Python, alongside SQL and algorithmic problem-solving milestones.
-          </p>
-        </div>
+        <Reveal>
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="type-eyebrow">Credentials &amp; Milestones</p>
+            <h2 className="type-section-title">
+              Achievements &amp; Certifications
+            </h2>
+            <p className="type-section-lead">
+              Verified credentials in Agentic AI, Artificial Intelligence, and Python, alongside SQL and algorithmic problem-solving milestones.
+            </p>
+          </div>
+        </Reveal>
 
         {/* 3-Column Clean White Certification Cards */}
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {CERTIFICATIONS.map((cert) => (
-            <article
-              key={cert.title}
-              className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-indigo-100/90 bg-white shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#6F34FE]/40 hover:shadow-md dark:border-slate-800 dark:bg-[#131129] dark:hover:border-[#6F34FE]/60"
-            >
+          {CERTIFICATIONS.map((cert, idx) => (
+            <Reveal key={cert.title} delay={idx * 100}>
+              <article
+                className="group flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-indigo-100/90 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-[#6F34FE]/40 hover:shadow-md dark:border-slate-800 dark:bg-[#131129] dark:hover:border-[#6F34FE]/60"
+              >
               <div>
                 {/* Consistent Certificate / Badge Preview Stage */}
                 <div className="relative h-48 w-full border-b border-indigo-100/80 bg-[#F8FAFF] sm:h-52 dark:border-slate-800 dark:bg-[#0D0B1F]/70">
@@ -102,6 +105,7 @@ export default function CertificationsSection() {
                 </a>
               </div>
             </article>
+            </Reveal>
           ))}
         </div>
 
@@ -110,10 +114,10 @@ export default function CertificationsSection() {
           {ACHIEVEMENTS.map((item, idx) => {
             const Icon = idx === 0 ? Trophy : Users;
             return (
-              <div
-                key={item.title}
-                className="flex flex-col justify-between rounded-2xl border border-indigo-100/80 bg-[#F8FAFF] p-6 shadow-xs transition-all hover:border-[#6F34FE]/40 hover:bg-white hover:shadow-md dark:border-slate-800 dark:bg-[#131129] dark:hover:border-[#6F34FE]/60"
-              >
+              <Reveal key={item.title} delay={idx * 110}>
+                <div
+                  className="flex h-full flex-col justify-between rounded-2xl border border-indigo-100/80 bg-[#F8FAFF] p-6 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#6F34FE]/40 hover:bg-white hover:shadow-md dark:border-slate-800 dark:bg-[#131129] dark:hover:border-[#6F34FE]/60"
+                >
                 <div>
                   <div className="flex items-center justify-between gap-3">
                     <span
@@ -142,6 +146,7 @@ export default function CertificationsSection() {
                   <p className="type-body mt-2.5">{item.description}</p>
                 </div>
               </div>
+              </Reveal>
             );
           })}
         </div>

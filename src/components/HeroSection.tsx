@@ -101,17 +101,16 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Clean Reference-Style Uncropped Vertical Portrait */}
+          {/* Right Column: Clean Reference-Style Vertical Portrait */}
           <div className="min-w-0 lg:col-span-5">
             <div className="animate-hero-photo flex justify-center">
-              <div className="overflow-hidden rounded-lg shadow-xl shadow-indigo-950/10 ring-1 ring-indigo-100/80 dark:shadow-black/50 dark:ring-slate-800">
+              <div className="animate-float-slow relative aspect-[3/4] w-full max-w-[290px] overflow-hidden rounded-xl shadow-xl shadow-indigo-950/12 ring-1 ring-indigo-100/90 transition-transform duration-500 hover:scale-[1.015] sm:max-w-[320px] lg:max-w-[350px] dark:shadow-black/50 dark:ring-slate-800">
                 <Image
                   src={PROFILE.profileImage}
                   alt={`${PROFILE.name} profile photograph`}
-                  width={461}
-                  height={1024}
-                  sizes="(max-width: 640px) 200px, 230px"
-                  className="block h-auto max-h-[420px] w-auto sm:max-h-[450px] lg:max-h-[470px]"
+                  fill
+                  sizes="(max-width: 640px) 290px, (max-width: 1024px) 320px, 350px"
+                  className="object-cover object-[50%_64%]"
                   priority
                 />
               </div>

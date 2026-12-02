@@ -13,6 +13,7 @@ import {
   Send,
 } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
+import Reveal from "@/components/Reveal";
 
 export default function ContactSection() {
   const [copiedField, setCopiedField] = useState<string | null>(null);
@@ -65,17 +66,20 @@ export default function ContactSection() {
       className="bg-pastel-section border-t border-indigo-100/60 py-14 sm:py-20 dark:border-slate-800/80"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <p className="type-eyebrow">Contact</p>
-          <h2 className="type-section-title">Get In Touch</h2>
-          <p className="type-section-lead">
-            Open to SDE and Full-Stack Developer opportunities. Feel free to reach out directly via email, phone, or LinkedIn.
-          </p>
-        </div>
+        <Reveal>
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="type-eyebrow">Contact</p>
+            <h2 className="type-section-title">Get In Touch</h2>
+            <p className="type-section-lead">
+              Open to SDE and Full-Stack Developer opportunities. Feel free to reach out directly via email, phone, or LinkedIn.
+            </p>
+          </div>
+        </Reveal>
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12">
           {/* Direct Contact Details */}
-          <div className="min-w-0 space-y-4 lg:col-span-5">
+          <Reveal delay={80} className="min-w-0 lg:col-span-5">
+          <div className="space-y-4">
             <div className="flex items-center justify-between gap-3 rounded-2xl border border-indigo-100/80 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-[#0D0B1F]">
               <div className="flex min-w-0 items-center gap-3.5">
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#6F34FE]/10 text-[#6F34FE] dark:bg-[#6F34FE]/20 dark:text-[#A584FF]">
@@ -194,9 +198,11 @@ export default function ContactSection() {
               <span>Download Resume (PDF)</span>
             </a>
           </div>
+          </Reveal>
 
           {/* Interactive Message Form */}
-          <div className="min-w-0 rounded-3xl border border-indigo-100/80 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7 dark:border-slate-800 dark:bg-[#0D0B1F]">
+          <Reveal delay={160} className="min-w-0 lg:col-span-7">
+          <div className="rounded-3xl border border-indigo-100/80 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-[#0D0B1F]">
             <h3 className="text-xl font-bold text-[#3F396D] dark:text-white">
               Send a Message
             </h3>
@@ -299,6 +305,7 @@ export default function ContactSection() {
               </button>
             </form>
           </div>
+          </Reveal>
         </div>
       </div>
     </section>
