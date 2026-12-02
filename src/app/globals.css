@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-josefin), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@custom-variant dark (&:is(.dark, .dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Soft pastel sky-lavender hero background matching the reference design */
+.bg-hero-wash {
+  background: linear-gradient(135deg, #f2f6ff 0%, #ebf3ff 52%, #f5f3ff 100%);
+}
+
+.dark .bg-hero-wash {
+  background: linear-gradient(135deg, #100d28 0%, #0d132b 52%, #090818 100%);
+}
+
+/* Alternating subtle pastel section background */
+.bg-pastel-section {
+  background-color: #f4f7ff;
+}
+
+.dark .bg-pastel-section {
+  background-color: #131129;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroPhotoIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes caretBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-hero-up {
+  animation: heroFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-photo {
+  animation: heroPhotoIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-caret {
+  animation: caretBlink 0.9s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-up,
+  .animate-hero-photo,
+  .animate-caret {
+    animation: none;
+  }
+}
+
+/* Smooth focus ring */
+*:focus-visible {
+  outline: 2px solid #6f34fe;
+  outline-offset: 2px;
+}
